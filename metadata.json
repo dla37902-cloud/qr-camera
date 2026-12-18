@@ -1,0 +1,6 @@
+{
+  "name": "SelfieQR",
+  "description": "Genera un código QR para que otra persona grabe un video selfie de 10 segundos centrando su rostro en un óvalo o círculo.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
